@@ -15,6 +15,11 @@ public class DockerAppController {
         this.service = service;
     }
 
+    @GetMapping("/hello")
+public String hello() {
+    return "Hello from Render!";
+}
+    
     @GetMapping
     public String test() {
         return service.testApp();

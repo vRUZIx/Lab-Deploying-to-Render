@@ -3,7 +3,8 @@ services:
     image: mysql:8.0
     container_name: devops-db
     environment:
-      MYSQL_DATABASE: root
+      MYSQL_DATABASE: devopsapp
+
       MYSQL_ROOT_PASSWORD: secret
     ports:
       - "3307:3306"
